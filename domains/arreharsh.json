@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "arreharsh"
+    "username": "arreharsh",
+    "email": "arreharsh@gmail.com"
   },
   "records": {
     "CNAME": "harshstack.netlify.app"
